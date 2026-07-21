@@ -1,3 +1,3 @@
 # Juan Pablo Quintero
 
-Coloque las diapositivas generadas en la carpeta `slides`.
+Place the generated slides in the `slides` folder.
