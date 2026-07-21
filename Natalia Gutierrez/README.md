@@ -1,3 +1,3 @@
 # Natalia Gutierrez
 
-Place the generated slides in the `slides` folder.
+Place any generated slides in the `slides` folder.
