@@ -1,3 +1,3 @@
 # Natalia Gutierrez
 
-Coloque las diapositivas generadas en la carpeta `slides`.
+Place the generated slides in the `slides` folder.
